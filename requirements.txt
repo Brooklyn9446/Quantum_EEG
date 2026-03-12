@@ -4,5 +4,6 @@ scipy
 matplotlib
 scikit-learn
 qiskit
+qiskit-aer
 pandas
 seaborn
